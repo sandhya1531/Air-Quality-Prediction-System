@@ -121,6 +121,6 @@ Through this project, I gained hands-on experience in:
 
 Sandhya Belavi
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/sandhya1531
 
 LinkedIn: https://www.linkedin.com/in/sandhya-belavi-699298293/
